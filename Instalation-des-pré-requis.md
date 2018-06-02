@@ -23,3 +23,5 @@ Pour cela nous allons utilisé "[Chocolatey](https://chocolatey.org/)"
 * Procédure similaire a GIT avec la commande: "choco install nodejs"
 
 # On redemmare l'invité de commande (en mode Admin) pour acceder aux nouvelle commande des package précédent.
+
+# On install le client vueJS pour deployer une application NUXT
